@@ -12,5 +12,7 @@ int main(){
 
     cout << "Новая ветка!" << endl;
 
+    cout << "kfjgdkng" << endl;
+
     return 0;
 }
