@@ -2,10 +2,15 @@
 using namespace std;
 
 int main(){
-<<<<<<< HEAD
     cout << "Робот двигается прямо!" << endl;
-=======
     cout << "Сенсор включен" << endl;
->>>>>>> sensors
+
+    int temp = 30;
+    if (temp > 25){
+        cout << "FAN ON" << endl;
+    }
+
+    cout << "Новая ветка!" << endl;
+
     return 0;
 }
