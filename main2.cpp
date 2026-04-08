@@ -2,6 +2,6 @@
 using namespace std;
 
 int main(){
-    cout << "Робот поехал!" << endl;
+    cout << "Робот двигается прямо!" << endl;
     return 0;
 }
